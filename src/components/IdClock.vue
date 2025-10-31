@@ -23,3 +23,11 @@ export default {
   },
 };
 </script>
+
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap");
+#IdClock {
+  font-family: "Bitcount Grid Single", system-ui;
+  font-weight: bold;
+}
+</style>
